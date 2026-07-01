@@ -1,0 +1,9 @@
+{
+  "name": "raffle-checker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev-server.js",
+    "test": "node tests/lookup.test.js && node tests/parse-tickets.test.js"
+  }
+}
