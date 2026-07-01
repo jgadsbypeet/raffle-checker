@@ -2,6 +2,9 @@
   publish = "web"
   functions = "netlify/functions"
 
+[build.environment]
+  GOOGLE_SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/11QB1_tBEo3WB1SceAobw7C8nOq1bkQ7FEXaFPeRZ9nI/export?format=csv"
+
 [[redirects]]
   from = "/api/tickets"
   to = "/.netlify/functions/tickets"
